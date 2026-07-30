@@ -1,0 +1,413 @@
+2026-07-30 13:50:16 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 13:50:16 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 13:50:18 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 13:50:18 - [32minfo[39m: SDK run started with id: f1537081-efb6-4b77-ac5b-b3401d8364b8
+2026-07-30 13:50:18 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 13:50:18 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 13:50:19 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 13:50:19 - [32minfo[39m: Testhub started with id: czmue1sgyohbtbfc2edvqc9ehmqnbfhnuounppdv
+2026-07-30 13:50:19 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 13:50:19 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 13:50:29 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 13:50:29 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 13:50:29 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 13:50:29 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 13:50:29 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 13:50:39 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 13:50:39 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 13:50:39 - [32minfo[39m: Visit https://automation.browserstack.com/builds/czmue1sgyohbtbfc2edvqc9ehmqnbfhnuounppdv to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 13:50:40 - [32minfo[39m: SDK run ended for id: f1537081-efb6-4b77-ac5b-b3401d8364b8, testhub id: czmue1sgyohbtbfc2edvqc9ehmqnbfhnuounppdv
+2026-07-30 13:50:51 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 13:50:51 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 13:54:57 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 13:54:57 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 13:54:57 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 13:54:57 - [32minfo[39m: SDK run started with id: 6163cf37-0402-4ff8-8f4f-7d8a1ecda8e9
+2026-07-30 13:54:57 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 13:54:57 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 13:54:58 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 13:54:58 - [32minfo[39m: Testhub started with id: huxck2cnvwj8xq251ykm3zteqorcnl3g6mokm0bo
+2026-07-30 13:54:58 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 13:54:58 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 13:55:05 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 13:55:05 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 13:55:05 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 13:55:05 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 13:55:05 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 13:56:34 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 13:56:34 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 13:56:34 - [32minfo[39m: Visit https://automation.browserstack.com/builds/huxck2cnvwj8xq251ykm3zteqorcnl3g6mokm0bo to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 13:56:35 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/0017f6744546e71cc14d031cc33875462c763566
+2026-07-30 13:56:35 - [32minfo[39m: SDK run ended for id: 6163cf37-0402-4ff8-8f4f-7d8a1ecda8e9, testhub id: huxck2cnvwj8xq251ykm3zteqorcnl3g6mokm0bo
+2026-07-30 13:56:38 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 13:56:38 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 14:17:41 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 14:17:41 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 14:17:41 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 14:17:41 - [32minfo[39m: SDK run started with id: e0bf33e7-63f3-4b4a-a31f-72b86a4492bb
+2026-07-30 14:17:41 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 14:17:41 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 14:17:42 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 14:17:42 - [32minfo[39m: Testhub started with id: aklj4janocymwwrt7ysfnlphmhf5rf7u9oqs1lee
+2026-07-30 14:17:42 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 14:17:42 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 14:17:50 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:17:50 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:17:50 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:17:50 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:17:50 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:19:12 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 14:19:13 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 14:19:13 - [32minfo[39m: Visit https://automation.browserstack.com/builds/aklj4janocymwwrt7ysfnlphmhf5rf7u9oqs1lee to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 14:19:14 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/bb1a6ab7a164785d87f202b1a4a30307e2fee22b
+2026-07-30 14:19:14 - [32minfo[39m: SDK run ended for id: e0bf33e7-63f3-4b4a-a31f-72b86a4492bb, testhub id: aklj4janocymwwrt7ysfnlphmhf5rf7u9oqs1lee
+2026-07-30 14:19:17 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 14:19:17 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 14:23:51 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 14:23:51 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 14:23:51 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 14:23:51 - [32minfo[39m: SDK run started with id: 2174221f-6de8-4f59-9e5c-c47212730871
+2026-07-30 14:23:51 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 14:23:51 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 14:23:52 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 14:23:52 - [32minfo[39m: Testhub started with id: batwikk537j681gplqb4ujdhfuzqiuonyio1thtv
+2026-07-30 14:23:52 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 14:23:52 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 14:24:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:24:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:24:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:24:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:24:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:25:28 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 14:25:29 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 14:25:29 - [32minfo[39m: Visit https://automation.browserstack.com/builds/batwikk537j681gplqb4ujdhfuzqiuonyio1thtv to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 14:25:30 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/4f799a07d4b433ba2b64d070cd9e9ff2d66053c5
+2026-07-30 14:25:30 - [32minfo[39m: SDK run ended for id: 2174221f-6de8-4f59-9e5c-c47212730871, testhub id: batwikk537j681gplqb4ujdhfuzqiuonyio1thtv
+2026-07-30 14:25:34 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 14:25:34 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 14:53:07 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 14:53:07 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 14:53:09 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 14:53:09 - [32minfo[39m: SDK run started with id: 4683c72b-3f07-4c64-b595-3ecc94cad4e9
+2026-07-30 14:53:09 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 14:53:11 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 14:53:12 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 14:53:12 - [32minfo[39m: Testhub started with id: rhe0oyxbzmkgvdqlkcuvyxltw8laf2jmt0hrpxsb
+2026-07-30 14:53:12 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 14:53:12 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 14:53:44 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:53:44 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:53:44 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:53:44 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:53:44 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 14:56:26 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 14:56:27 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 14:56:27 - [32minfo[39m: Visit https://automation.browserstack.com/builds/rhe0oyxbzmkgvdqlkcuvyxltw8laf2jmt0hrpxsb to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 14:56:28 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/f6b0c6fd6c3a698fbce6840317d2c755032146c6
+2026-07-30 14:56:28 - [32minfo[39m: SDK run ended for id: 4683c72b-3f07-4c64-b595-3ecc94cad4e9, testhub id: rhe0oyxbzmkgvdqlkcuvyxltw8laf2jmt0hrpxsb
+2026-07-30 14:56:39 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 14:56:39 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 15:04:50 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 15:04:50 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 15:04:50 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 15:04:50 - [32minfo[39m: SDK run started with id: 8a39f934-4a89-492d-9463-6d82b1638e10
+2026-07-30 15:04:50 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 15:04:51 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 15:04:52 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 15:04:52 - [32minfo[39m: Testhub started with id: irbebjm2fxuxp4uag9ayuo7vpi8m8hllkqabj2vr
+2026-07-30 15:04:52 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 15:04:52 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 15:05:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:05:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:05:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:05:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:05:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:08:10 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 15:08:11 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 15:08:11 - [32minfo[39m: Visit https://automation.browserstack.com/builds/irbebjm2fxuxp4uag9ayuo7vpi8m8hllkqabj2vr to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 15:08:12 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/009b1b1060d5f1171ddca88df544993750aaac23
+2026-07-30 15:08:12 - [32minfo[39m: SDK run ended for id: 8a39f934-4a89-492d-9463-6d82b1638e10, testhub id: irbebjm2fxuxp4uag9ayuo7vpi8m8hllkqabj2vr
+2026-07-30 15:08:15 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 15:08:15 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 15:37:11 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 15:37:11 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 15:37:11 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 15:37:11 - [32minfo[39m: SDK run started with id: f3ccd83f-7a53-4dee-9b61-c5c7974c5803
+2026-07-30 15:37:11 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 15:37:11 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 15:37:12 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 15:37:12 - [32minfo[39m: Testhub started with id: aseffsmnvi49bvl57vqfeenosna8hzpfxeelbtsi
+2026-07-30 15:37:12 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 15:37:12 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 15:37:20 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:37:20 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:37:20 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:37:20 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:37:20 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:38:15 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 15:38:16 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 15:38:16 - [32minfo[39m: Visit https://automation.browserstack.com/builds/aseffsmnvi49bvl57vqfeenosna8hzpfxeelbtsi to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 15:38:17 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/dbfc2b8e6dbd47754f8a4e3dd4051a06faa76f7b
+2026-07-30 15:38:17 - [32minfo[39m: SDK run ended for id: f3ccd83f-7a53-4dee-9b61-c5c7974c5803, testhub id: aseffsmnvi49bvl57vqfeenosna8hzpfxeelbtsi
+2026-07-30 15:38:19 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 15:38:19 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 15:40:17 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 15:40:17 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 15:40:17 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 15:40:17 - [32minfo[39m: SDK run started with id: fceaef2e-294f-4205-878a-95b21b40c66f
+2026-07-30 15:40:17 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 15:40:18 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 15:40:18 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 15:40:18 - [32minfo[39m: Testhub started with id: ctzvgg9viojgw3ggk518fszeq2nxlpntlfwdzzew
+2026-07-30 15:40:18 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 15:40:18 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 15:40:26 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:40:26 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:40:26 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:40:26 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:40:26 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:41:21 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 15:41:22 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 15:41:22 - [32minfo[39m: Visit https://automation.browserstack.com/builds/ctzvgg9viojgw3ggk518fszeq2nxlpntlfwdzzew to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 15:41:23 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/33b9d9f6d9cf5a071b7b104aa3bd6891f8a32dc4
+2026-07-30 15:41:23 - [32minfo[39m: SDK run ended for id: fceaef2e-294f-4205-878a-95b21b40c66f, testhub id: ctzvgg9viojgw3ggk518fszeq2nxlpntlfwdzzew
+2026-07-30 15:41:25 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 15:41:25 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 15:56:15 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 15:56:15 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 15:56:15 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 15:56:15 - [32minfo[39m: SDK run started with id: 9f4bb88d-d058-49c3-8f4e-25676fee7b34
+2026-07-30 15:56:15 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 15:56:16 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 15:56:16 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 15:56:16 - [32minfo[39m: Testhub started with id: mkso1mhy4mb1jwfrkvqwlxoge5clhsrv9bezpxnw
+2026-07-30 15:56:16 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 15:56:16 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 15:56:25 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:56:25 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:56:25 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:56:25 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:56:25 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 15:57:23 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 15:57:24 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 15:57:24 - [32minfo[39m: Visit https://automation.browserstack.com/builds/mkso1mhy4mb1jwfrkvqwlxoge5clhsrv9bezpxnw to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 15:57:24 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/64bb4a79ab17da3fbbb20b9c871e4d14d900096b
+2026-07-30 15:57:25 - [32minfo[39m: SDK run ended for id: 9f4bb88d-d058-49c3-8f4e-25676fee7b34, testhub id: mkso1mhy4mb1jwfrkvqwlxoge5clhsrv9bezpxnw
+2026-07-30 15:57:27 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 15:57:27 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 16:08:09 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 16:08:09 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 16:08:09 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 16:08:09 - [32minfo[39m: SDK run started with id: 3075f6f7-395d-4c03-b9ff-b21f07e734b8
+2026-07-30 16:08:09 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 16:08:09 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 16:08:10 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 16:08:10 - [32minfo[39m: Testhub started with id: gqrc03ov3wxxiycl9tcnqoep5cjfitop67urtjz8
+2026-07-30 16:08:10 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 16:08:10 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 16:08:18 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:08:18 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:08:18 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:08:18 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:08:18 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:09:35 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 16:09:36 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:09:36 - [32minfo[39m: Visit https://automation.browserstack.com/builds/gqrc03ov3wxxiycl9tcnqoep5cjfitop67urtjz8 to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 16:09:37 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/7068ac179286d651f9e10b1eba6e9babc678b117
+2026-07-30 16:09:37 - [32minfo[39m: SDK run ended for id: 3075f6f7-395d-4c03-b9ff-b21f07e734b8, testhub id: gqrc03ov3wxxiycl9tcnqoep5cjfitop67urtjz8
+2026-07-30 16:09:40 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:09:40 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 16:14:07 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 16:14:07 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 16:14:07 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 16:14:07 - [32minfo[39m: SDK run started with id: 8e0771e5-8ef2-460c-a7f7-63e0e67fc5f6
+2026-07-30 16:14:07 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 16:14:07 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 16:14:08 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 16:14:08 - [32minfo[39m: Testhub started with id: rlauylhsxxbbzvxyz8upi6ikcvmshnfpdfkowmde
+2026-07-30 16:14:08 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 16:14:08 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 16:14:16 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:14:16 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:14:16 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:14:16 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:14:16 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:15:22 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 16:15:23 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:15:23 - [32minfo[39m: Visit https://automation.browserstack.com/builds/rlauylhsxxbbzvxyz8upi6ikcvmshnfpdfkowmde to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 16:15:24 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/7bbeb3934b64323454945718639dc167c09261f3
+2026-07-30 16:15:24 - [32minfo[39m: SDK run ended for id: 8e0771e5-8ef2-460c-a7f7-63e0e67fc5f6, testhub id: rlauylhsxxbbzvxyz8upi6ikcvmshnfpdfkowmde
+2026-07-30 16:15:27 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:15:27 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 16:17:51 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 16:17:51 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 16:17:51 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 16:17:51 - [32minfo[39m: SDK run started with id: 8c352831-b526-4073-b1ab-f6901f95f7d4
+2026-07-30 16:17:51 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 16:17:52 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 16:17:53 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 16:17:53 - [32minfo[39m: Testhub started with id: j7q5u9rffnym0ajkhj4upijn31vrh6wbfo9ihbvz
+2026-07-30 16:17:53 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 16:17:53 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 16:18:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:18:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:18:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:18:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:18:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:18:57 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 16:18:57 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:18:57 - [32minfo[39m: Visit https://automation.browserstack.com/builds/j7q5u9rffnym0ajkhj4upijn31vrh6wbfo9ihbvz to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 16:18:58 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/d547d71425cbf98416dd0a7034c19c5f4d1fa633
+2026-07-30 16:18:58 - [32minfo[39m: SDK run ended for id: 8c352831-b526-4073-b1ab-f6901f95f7d4, testhub id: j7q5u9rffnym0ajkhj4upijn31vrh6wbfo9ihbvz
+2026-07-30 16:19:00 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:19:00 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 16:20:58 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 16:20:58 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 16:20:58 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 16:20:58 - [32minfo[39m: SDK run started with id: f095362d-6a49-4f43-9d42-87047a529e28
+2026-07-30 16:20:58 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 16:20:59 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 16:21:00 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 16:21:00 - [32minfo[39m: Testhub started with id: nai0l5eo0i2tnwjuoyybjgbninjwmzojbrbux7hl
+2026-07-30 16:21:00 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 16:21:00 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 16:21:08 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:21:08 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:21:08 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:21:08 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:21:08 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:22:14 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 16:22:16 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:22:16 - [32minfo[39m: Visit https://automation.browserstack.com/builds/nai0l5eo0i2tnwjuoyybjgbninjwmzojbrbux7hl to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 16:22:18 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/f09d57428f438bea96e63b1c54ce8ef324a11cb9
+2026-07-30 16:22:18 - [32minfo[39m: SDK run ended for id: f095362d-6a49-4f43-9d42-87047a529e28, testhub id: nai0l5eo0i2tnwjuoyybjgbninjwmzojbrbux7hl
+2026-07-30 16:22:21 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:22:21 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 16:23:32 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 16:23:32 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 16:23:32 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 16:23:32 - [32minfo[39m: SDK run started with id: e7c894ac-6c5f-415c-964c-16be41a3d0a5
+2026-07-30 16:23:32 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 16:23:32 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 16:23:33 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 16:23:33 - [32minfo[39m: Testhub started with id: 6wqg7u2vlwcwzp4blle7stxcohlz2rg9butfptip
+2026-07-30 16:23:33 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 16:23:33 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 16:23:41 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:23:41 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:23:41 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:23:41 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:23:41 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:25:06 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 16:25:06 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:25:06 - [32minfo[39m: Visit https://automation.browserstack.com/builds/6wqg7u2vlwcwzp4blle7stxcohlz2rg9butfptip to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 16:25:07 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/540fd0d6cf9f4ca2937de86e437ab625c0d0ce53
+2026-07-30 16:25:07 - [32minfo[39m: SDK run ended for id: e7c894ac-6c5f-415c-964c-16be41a3d0a5, testhub id: 6wqg7u2vlwcwzp4blle7stxcohlz2rg9butfptip
+2026-07-30 16:25:10 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:25:10 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 16:38:48 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 16:38:48 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 16:38:48 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 16:38:48 - [32minfo[39m: SDK run started with id: 85f76bbc-e700-4e03-ba4f-aef71cffdb5f
+2026-07-30 16:38:48 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 16:38:48 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 16:38:49 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 16:38:49 - [32minfo[39m: Testhub started with id: md1hjc04f8kh1a6bnb0f88u7zfhcdtiemnqgaspz
+2026-07-30 16:38:49 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 16:38:49 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 16:38:58 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:38:58 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:38:58 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:38:58 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:38:58 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:40:04 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 16:40:05 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:40:05 - [32minfo[39m: Visit https://automation.browserstack.com/builds/md1hjc04f8kh1a6bnb0f88u7zfhcdtiemnqgaspz to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 16:40:06 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/42c5175d7da081433395649a52a9c8db025c372c
+2026-07-30 16:40:06 - [32minfo[39m: SDK run ended for id: 85f76bbc-e700-4e03-ba4f-aef71cffdb5f, testhub id: md1hjc04f8kh1a6bnb0f88u7zfhcdtiemnqgaspz
+2026-07-30 16:40:08 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:40:08 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 16:44:02 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 16:44:02 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 16:44:02 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 16:44:02 - [32minfo[39m: SDK run started with id: ad717a7a-3df3-47e0-8a2d-c7693dc1fbf3
+2026-07-30 16:44:02 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 16:44:02 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 16:44:03 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 16:44:03 - [32minfo[39m: Testhub started with id: y82aq8dcdmrcbc4thl2zsazkex16mdv5i4ryushe
+2026-07-30 16:44:03 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 16:44:03 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 16:44:11 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:44:11 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:44:11 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:44:11 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:44:11 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:45:26 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 16:45:27 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:45:27 - [32minfo[39m: Visit https://automation.browserstack.com/builds/y82aq8dcdmrcbc4thl2zsazkex16mdv5i4ryushe to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 16:45:28 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/e5c9ceeff92245c9b38712dce7f0bdcc3a3dc16e
+2026-07-30 16:45:28 - [32minfo[39m: SDK run ended for id: ad717a7a-3df3-47e0-8a2d-c7693dc1fbf3, testhub id: y82aq8dcdmrcbc4thl2zsazkex16mdv5i4ryushe
+2026-07-30 16:45:31 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:45:31 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 16:48:26 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 16:48:26 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 16:48:26 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 16:48:26 - [32minfo[39m: SDK run started with id: 90025828-3593-4f47-b946-040c2f62f372
+2026-07-30 16:48:26 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 16:48:26 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 16:48:27 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 16:48:27 - [32minfo[39m: Testhub started with id: y9zxqzjdu3eph3fuwpx1oxedsd9orlc5krmdfvwq
+2026-07-30 16:48:27 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 16:48:27 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 16:48:35 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:48:35 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:48:35 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:48:35 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:48:35 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:49:27 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 16:49:28 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:49:28 - [32minfo[39m: Visit https://automation.browserstack.com/builds/y9zxqzjdu3eph3fuwpx1oxedsd9orlc5krmdfvwq to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 16:49:29 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/fda4e3f4916e7d64dce809ec0a6db22f62a89474
+2026-07-30 16:49:29 - [32minfo[39m: SDK run ended for id: 90025828-3593-4f47-b946-040c2f62f372, testhub id: y9zxqzjdu3eph3fuwpx1oxedsd9orlc5krmdfvwq
+2026-07-30 16:49:31 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:49:31 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2026-07-30 16:50:50 - [32minfo[39m: Reading configs from C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\browserstack.yml
+2026-07-30 16:50:50 - [32minfo[39m: Log Directory has been set to C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\log
+2026-07-30 16:50:50 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\nitin\OneDrive\Desktop\browserstack-assignment\browserstack-elpais-assignment\node_modules\browserstack-node-sdk\src\bin\runner.js jest src/tests/elpais.test.js
+2026-07-30 16:50:50 - [32minfo[39m: SDK run started with id: 0263fab4-f03f-4df7-83c4-53d72765ab4f
+2026-07-30 16:50:50 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-07-30 16:50:51 - [32minfo[39m: Modifying jest configs to run tests on BrowserStack
+2026-07-30 16:50:51 - [31merror[39m: ACCESSIBILITY Build creation failed
+2026-07-30 16:50:51 - [32minfo[39m: Testhub started with id: rgoemsnr6vvhfxhcw9to0pr2t43dfq7jhqjrvuhi
+2026-07-30 16:50:51 - [32minfo[39m: Creating jest_browserstack.config.js with browserstack jest configs
+2026-07-30 16:50:51 - [32minfo[39m: Showing jest logs and reporter logs.
+2026-07-30 16:51:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:51:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:51:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:51:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:51:00 - [32minfo[39m: Configuring to run tests on BrowserStack
+2026-07-30 16:52:46 - [32minfo[39m: Deleting jest_browserstack.config.js
+2026-07-30 16:52:47 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:52:47 - [32minfo[39m: Visit https://automation.browserstack.com/builds/rgoemsnr6vvhfxhcw9to0pr2t43dfq7jhqjrvuhi to view build report, insights, and many more debugging information all at one place!
+
+2026-07-30 16:52:47 - [32minfo[39m: View build on BrowserStack dashboard: https://automate.browserstack.com/dashboard/v2/builds/22303634f0ff929c271d970d34af55ccbebe39c8
+2026-07-30 16:52:48 - [32minfo[39m: SDK run ended for id: 0263fab4-f03f-4df7-83c4-53d72765ab4f, testhub id: rgoemsnr6vvhfxhcw9to0pr2t43dfq7jhqjrvuhi
+2026-07-30 16:52:50 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-07-30 16:52:50 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.

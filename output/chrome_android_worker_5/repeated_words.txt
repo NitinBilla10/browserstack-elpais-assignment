@@ -1,0 +1,5 @@
+================================
+Words repeated more than twice:
+================================
+
+No words found appearing more than two times.

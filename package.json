@@ -1,0 +1,26 @@
+{
+  "name": "browserstack-elpais-assignment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "local": "jest src/tests/elpais.test.js",
+    "browserstack": "browserstack-node-sdk jest src/tests/elpais.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.19.0",
+    "browserstack-node-sdk": "^1.64.3",
+    "chalk": "^4.1.2",
+    "dotenv": "^17.4.2",
+    "jest": "^30.4.2",
+    "selenium-webdriver": "^4.46.0"
+  },
+  "devDependencies": {
+    "chromedriver": "^150.0.4"
+  }
+}

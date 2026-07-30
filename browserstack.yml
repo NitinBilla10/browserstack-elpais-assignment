@@ -1,0 +1,27 @@
+userName: ${BROWSERSTACK_USERNAME}
+accessKey: ${BROWSERSTACK_ACCESS_KEY}
+platforms:
+  - os: Windows
+    osVersion: 11
+    browserName: Chrome
+    browserVersion: latest
+  - os: Windows
+    osVersion: 11
+    browserName: Firefox
+    browserVersion: latest
+  - os: Windows
+    osVersion: 11
+    browserName: Edge
+    browserVersion: latest
+  - os: Windows
+    osVersion: 10
+    browserName: Chrome
+    browserVersion: latest
+  - osVersion: 13.0
+    deviceName: Samsung Galaxy S23
+    browserName: chrome
+    realMobile: true
+parallelsPerPlatform: 5
+browserstackLocal: false
+buildName: "El Pais BrowserStack Assignment"
+projectName: "El Pais Assignment"

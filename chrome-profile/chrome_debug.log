@@ -1,0 +1,86 @@
+[13688:44040:0730/141038.582:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:239] No machine level policy manager exists.
+[19144:45720:0730/141038.729:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[2372:21568:0730/141038.747:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[23484:22300:0730/141038.782:VERBOSE1:components\viz\service\main\viz_main_impl.cc:87] VizNullHypothesis is disabled (not a warning)
+[12908:15536:0730/141039.095:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[21884:27360:0730/141039.136:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[13688:44040:0730/141039.694:INFO:CONSOLE:2] "[PMUser] PMUser loaded!", source: https://static.prisa.com/dist/subs/pmuser/2.5.0/pmuser.min.js (2)
+[13688:44040:0730/141039.726:INFO:CONSOLE:2] "%cPMWall%c PMWall Version: 1.4.0 color: white; background-color: blue; padding: 1px 2px; border-radius: 5px; color: black; background-color: none; padding: 1px 2px; border-radius: 5px;", source: https://static.prisa.com/dist/subs/pmwall/1.4.0/pmwall.min.js (2)
+[13688:44040:0730/141039.751:INFO:CONSOLE:1] "window.PMWallAutopilot no existe:", source: https://static.elpais.com/dist/resources/js/81e24a3985aed7f4a6d55551b35b24cd/ENP-section-front.js (1)
+[13688:44040:0730/141039.880:INFO:CONSOLE:2] " ", source: https://dd.elpais.com/tags.js (2)
+[29196:23280:0730/141039.949:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[13688:44040:0730/141040.029:INFO:CONSOLE:88] "[GSI_LOGGER]: FedCM get() rejects with TypeError: Failed to execute 'get' on 'CredentialsContainer': Failed to read the 'identity' property from 'CredentialRequestOptions': Failed to read the 'mode' property from 'IdentityCredentialRequestOptions': The provided value 'widget' is not a valid enum value of type IdentityCredentialRequestOptionsMode.", source: https://accounts.google.com/gsi/client (88)
+[13688:44040:0730/141040.203:INFO:CONSOLE:2] "Results:  ", source:  (2)
+[30544:19060:0730/141040.211:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[13688:44040:0730/141040.299:INFO:CONSOLE:19] "[GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202607290101/pubads_impl.js?cb=122880054 (19)
+[13688:44040:0730/141040.303:INFO:CONSOLE:19] "[GPT] Slot.getTargeting is deprecated, use Slot.getConfig('targeting') instead.
+https://goo.gle/gpt-message#201", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202607290101/pubads_impl.js?cb=122880054 (19)
+[13688:44040:0730/141040.462:WARNING:chrome\browser\media\prefs\capture_device_ranking.h:256] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[13688:44040:0730/141040.462:WARNING:chrome\browser\media\prefs\capture_device_ranking.h:256] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[50792:46220:0730/141040.478:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[26296:30488:0730/141040.517:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[13688:44040:0730/141040.538:INFO:CONSOLE:1] "%c Prisa_Brand_Solutions  color: #fff; background-color: #03579e; border-radius: 4px;  --> countryByTimeZone: N/A", source: https://ak-ads-ns.prisasd.com/slot/elpais/slot.js (1)
+[13688:44040:0730/141040.545:INFO:CONSOLE:1] "%c Prisa_Brand_Solutions  color: #fff; background-color: #03579e; border-radius: 4px;  --> countryByTimeZone: N/A", source: https://ak-ads-ns.prisasd.com/slot/elpais/slot.js (1)
+[13688:44040:0730/141040.545:INFO:CONSOLE:1] "%c Prisa_Brand_Solutions  color: #fff; background-color: #03579e; border-radius: 4px;  --> countryByTimeZone: N/A", source: https://ak-ads-ns.prisasd.com/slot/elpais/slot.js (1)
+[13688:44040:0730/141040.798:INFO:CONSOLE:1] "ERROR - (ATS-ENVELOPE-MODULE) Passed root domain is invalid!", source: https://ats-wrapper.privacymanager.io/ats-modules/a95fc332-885d-40c0-aa11-3c7c55aa0d7d/ats.js (1)
+[8772:23020:0730/141041.072:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[34612:35084:0730/141042.518:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[28524:43784:0730/141042.557:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[13688:44040:0730/141045.110:ERROR:components\device_event_log\device_event_log_impl.cc:200] [14:10:45.110] USB: usb_service_win.cc:108 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[13688:32104:0730/141045.322:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[13688:44040:0730/141053.075:INFO:CONSOLE:2] "[PMUser] PMUser loaded!", source: https://static.prisa.com/dist/subs/pmuser/2.5.0/pmuser.min.js (2)
+[13688:44040:0730/141053.081:INFO:CONSOLE:2] "%cPMWall%c PMWall Version: 1.4.0 color: white; background-color: blue; padding: 1px 2px; border-radius: 5px; color: black; background-color: none; padding: 1px 2px; border-radius: 5px;", source: https://static.prisa.com/dist/subs/pmwall/1.4.0/pmwall.min.js (2)
+[13688:44040:0730/141053.086:INFO:CONSOLE:1] "window.PMWallAutopilot no existe:", source: https://static.elpais.com/dist/resources/js/81e24a3985aed7f4a6d55551b35b24cd/ENP-section-front.js (1)
+[13688:44040:0730/141053.307:INFO:CONSOLE:1] "[setGoogleOneTapScript][error] TypeError: Cannot read properties of undefined (reading 'accounts')", source: https://static.elpais.com/dist/resources/js/81e24a3985aed7f4a6d55551b35b24cd/ENP-section-front.js (1)
+[13688:44040:0730/141053.452:INFO:CONSOLE:19] "[GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202607290101/pubads_impl.js?cb=122880054 (19)
+[13688:44040:0730/141053.453:INFO:CONSOLE:19] "[GPT] Slot.getTargeting is deprecated, use Slot.getConfig('targeting') instead.
+https://goo.gle/gpt-message#201", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202607290101/pubads_impl.js?cb=122880054 (19)
+[13688:44040:0730/141053.501:INFO:CONSOLE:1] "%c Prisa_Brand_Solutions  color: #fff; background-color: #03579e; border-radius: 4px;  --> countryByTimeZone: N/A", source: https://ak-ads-ns.prisasd.com/slot/elpais/slot.js (1)
+[13688:44040:0730/141053.505:INFO:CONSOLE:1] "%c Prisa_Brand_Solutions  color: #fff; background-color: #03579e; border-radius: 4px;  --> countryByTimeZone: N/A", source: https://ak-ads-ns.prisasd.com/slot/elpais/slot.js (1)
+[13688:44040:0730/141053.505:INFO:CONSOLE:1] "%c Prisa_Brand_Solutions  color: #fff; background-color: #03579e; border-radius: 4px;  --> countryByTimeZone: N/A", source: https://ak-ads-ns.prisasd.com/slot/elpais/slot.js (1)
+[13688:44040:0730/141053.575:INFO:CONSOLE:2] "Results:  ", source:  (2)
+[13688:44040:0730/141053.623:INFO:CONSOLE:2] " ", source: https://dd.elpais.com/tags.js (2)
+[13688:44040:0730/141053.636:WARNING:chrome\browser\media\prefs\capture_device_ranking.h:256] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[13688:44040:0730/141053.636:WARNING:chrome\browser\media\prefs\capture_device_ranking.h:256] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[13688:44040:0730/141053.871:INFO:CONSOLE:1] "ERROR - (ATS-ENVELOPE-MODULE) Passed root domain is invalid!", source: https://ats-wrapper.privacymanager.io/ats-modules/a95fc332-885d-40c0-aa11-3c7c55aa0d7d/ats.js (1)
+[48624:33452:0730/141054.532:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[11356:9128:0730/141054.606:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[19184:17612:0730/141054.969:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[13688:44040:0730/141055.959:INFO:CONSOLE:5] "A parser-blocking, cross site (i.e. different eTLD+1) script, https://static.prisa.com/dist/subs/securesharesession/v2/latest/securesharesession.min.js, is invoked via document.write. The network request for this script MAY be blocked by the browser in this or a future page load due to poor network connectivity. If blocked in this page load, it will be confirmed in a subsequent console message. See https://www.chromestatus.com/feature/5718547946799104 for more details.", source:  (5)
+[13688:44040:0730/141056.014:INFO:CONSOLE:1] "Subscriptions Showcase Version: 1.0.154", source: https://news.google.com/swg/js/v1/swg-gaa.js (1)
+[13688:44040:0730/141056.016:INFO:CONSOLE:1] "Subscriptions Runtime: 1.0.154", source: https://news.google.com/swg/js/v1/swg.js (1)
+[13688:44040:0730/141056.193:INFO:CONSOLE:2] "[PMUser] PMUser loaded!", source: https://static.prisa.com/dist/subs/pmuser/2.5.0/pmuser.min.js (2)
+[13688:44040:0730/141056.200:INFO:CONSOLE:2] "%cPMWall%c PMWall Version: 1.4.0 color: white; background-color: blue; padding: 1px 2px; border-radius: 5px; color: black; background-color: none; padding: 1px 2px; border-radius: 5px;", source: https://static.prisa.com/dist/subs/pmwall/1.4.0/pmwall.min.js (2)
+[13688:44040:0730/141056.523:INFO:CONSOLE:88] "[GSI_LOGGER]: FedCM get() rejects with TypeError: Failed to execute 'get' on 'CredentialsContainer': Failed to read the 'identity' property from 'CredentialRequestOptions': Failed to read the 'mode' property from 'IdentityCredentialRequestOptions': The provided value 'widget' is not a valid enum value of type IdentityCredentialRequestOptionsMode.", source: https://accounts.google.com/gsi/client (88)
+[13688:44040:0730/141056.560:INFO:CONSOLE:1] "adgb - not initialized.", source: https://cdn.taboola.com/libtrc/grupoprisa-elpais/loader.js (1)
+[13688:44040:0730/141056.604:INFO:CONSOLE:2] " ", source: https://dd.elpais.com/tags.js (2)
+[13688:44040:0730/141056.615:WARNING:chrome\browser\media\prefs\capture_device_ranking.h:256] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[13688:44040:0730/141056.615:WARNING:chrome\browser\media\prefs\capture_device_ranking.h:256] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[13688:44040:0730/141056.623:INFO:CONSOLE:2] "Results:  ", source:  (2)
+[30204:28164:0730/141057.682:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[4828:41372:0730/141058.227:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[48084:51088:0730/141059.467:WARNING:net\spdy\spdy_session.cc:3186] Received HEADERS for invalid stream 5
+[13688:32104:0730/141105.536:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[13688:32104:0730/141204.143:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[13688:44040:0730/141221.237:INFO:CONSOLE:5] "A parser-blocking, cross site (i.e. different eTLD+1) script, https://static.prisa.com/dist/subs/securesharesession/v2/latest/securesharesession.min.js, is invoked via document.write. The network request for this script MAY be blocked by the browser in this or a future page load due to poor network connectivity. If blocked in this page load, it will be confirmed in a subsequent console message. See https://www.chromestatus.com/feature/5718547946799104 for more details.", source:  (5)
+[13688:44040:0730/141221.391:INFO:CONSOLE:2] "[PMUser] PMUser loaded!", source: https://static.prisa.com/dist/subs/pmuser/2.5.0/pmuser.min.js (2)
+[13688:44040:0730/141221.400:INFO:CONSOLE:2] "%cPMWall%c PMWall Version: 1.4.0 color: white; background-color: blue; padding: 1px 2px; border-radius: 5px; color: black; background-color: none; padding: 1px 2px; border-radius: 5px;", source: https://static.prisa.com/dist/subs/pmwall/1.4.0/pmwall.min.js (2)
+[13688:44040:0730/141221.408:INFO:CONSOLE:1] "window.PMWallAutopilot no existe:", source: https://static.elpais.com/dist/resources/js/81e24a3985aed7f4a6d55551b35b24cd/ENP-article.js (1)
+[13688:44040:0730/141221.647:INFO:CONSOLE:1] "[setGoogleOneTapScript][error] TypeError: Cannot read properties of undefined (reading 'accounts')", source: https://static.elpais.com/dist/resources/js/81e24a3985aed7f4a6d55551b35b24cd/ENP-article.js (1)
+[13688:44040:0730/141221.726:INFO:CONSOLE:2] "Results:  ", source:  (2)
+[13688:44040:0730/141221.740:INFO:CONSOLE:19] "[GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202607290101/pubads_impl.js?cb=122880054 (19)
+[13688:44040:0730/141221.742:INFO:CONSOLE:19] "[GPT] Slot.getTargeting is deprecated, use Slot.getConfig('targeting') instead.
+https://goo.gle/gpt-message#201", source: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202607290101/pubads_impl.js?cb=122880054 (19)
+[13688:44040:0730/141221.791:INFO:CONSOLE:1] "%c Prisa_Brand_Solutions  color: #fff; background-color: #03579e; border-radius: 4px;  --> countryByTimeZone: N/A", source: https://ak-ads-ns.prisasd.com/slot/elpais/slot.js (1)
+[13688:44040:0730/141221.797:INFO:CONSOLE:1] "%c Prisa_Brand_Solutions  color: #fff; background-color: #03579e; border-radius: 4px;  --> countryByTimeZone: N/A", source: https://ak-ads-ns.prisasd.com/slot/elpais/slot.js (1)
+[13688:44040:0730/141221.797:INFO:CONSOLE:1] "%c Prisa_Brand_Solutions  color: #fff; background-color: #03579e; border-radius: 4px;  --> countryByTimeZone: N/A", source: https://ak-ads-ns.prisasd.com/slot/elpais/slot.js (1)
+[13688:44040:0730/141221.927:INFO:CONSOLE:2] " ", source: https://dd.elpais.com/tags.js (2)
+[13688:44040:0730/141221.942:WARNING:chrome\browser\media\prefs\capture_device_ranking.h:256] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[13688:44040:0730/141221.942:WARNING:chrome\browser\media\prefs\capture_device_ranking.h:256] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[13688:44040:0730/141222.144:INFO:CONSOLE:1] "ERROR - (ATS-ENVELOPE-MODULE) Passed root domain is invalid!", source: https://ats-wrapper.privacymanager.io/ats-modules/a95fc332-885d-40c0-aa11-3c7c55aa0d7d/ats.js (1)
+[13688:44040:0730/141222.745:INFO:CONSOLE:1] "%c Prisa_Brand_Solutions  color: #fff; background-color: #03579e; border-radius: 4px;  --> floorPrice: 0.05", source: https://ak-ads-ns.prisasd.com/slot/elpais/slot.js (1)
+[32132:32892:0730/141222.856:INFO:third_party\webrtc\rtc_base\cpu_info.cc:77] Available number of cores: 32
+[12908:48676:0730/141224.661:ERROR:media\base\status.h:550] DecoderStatus::0
